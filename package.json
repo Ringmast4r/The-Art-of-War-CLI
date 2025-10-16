@@ -1,0 +1,49 @@
+{
+  "name": "@fakeops/art-of-war-cli",
+  "version": "1.0.0",
+  "description": "An interactive CLI app to read The Art of War with crimson brushstroke theme",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "art-of-war": "./index.js",
+    "aow": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js"
+  },
+  "keywords": [
+    "art-of-war",
+    "sun-tzu",
+    "cli",
+    "philosophy",
+    "strategy",
+    "terminal",
+    "ascii-art",
+    "military",
+    "wisdom",
+    "interactive",
+    "crimson",
+    "brushstroke"
+  ],
+  "author": "FAKEOPS",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ringmast4r/art-of-war-cli"
+  },
+  "homepage": "https://github.com/Ringmast4r/art-of-war-cli#readme",
+  "bugs": {
+    "url": "https://github.com/Ringmast4r/art-of-war-cli/issues"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "blessed": "^0.1.81",
+    "boxen": "^7.1.1",
+    "chalk": "^5.3.0",
+    "inquirer": "^9.2.12",
+    "ora": "^8.0.1"
+  }
+}
