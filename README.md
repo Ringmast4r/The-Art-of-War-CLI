@@ -393,6 +393,6 @@ MIT License - Free to use for learning and personal projects.
 
 **Enjoy exploring the timeless wisdom of The Art of War!**
 
-*Built with ❤️ by FAKEOPS*
+*Built with ❤️ by Ringmast4r*
 
 🗡️ **Master strategy. Command respect. Achieve victory.** 🗡️
