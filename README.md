@@ -1,3 +1,25 @@
+<div align="center">
+
+<img width="100%" alt="THE ART OF WAR CLI" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:401F6F&height=220&section=header&text=THE%20ART%20OF%20WAR%20CLI&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Terminal%20%7C%20JavaScript%20%7C%20Node.js%20%7C%20Reader&descSize=16&descAlignY=58"/>
+
+`Terminal` [`JavaScript`](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [`Node.js`](https://nodejs.org/) `Reader` - An interactive CLI app to read The Art of War with crimson brushstroke theme and dynamic splash animations
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=401F6F&center=true&vCenter=true&multiline=true&repeat=true&width=950&height=90&lines=An+interactive+CLI+app+to+read+The+Art+of+War+with+crimson+brushstroke...%3BTerminal+%2F+JavaScript+%2F+Node.js+%2F+Reader)](https://git.io/typing-svg)
+
+<br>
+
+[![Project](https://img.shields.io/badge/Project-The--Art--of--War--CLI-401F6F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ringmast4r/The-Art-of-War-CLI)
+[![Format](https://img.shields.io/badge/Format-JavaScript-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ringmast4r/The-Art-of-War-CLI/tree/master)
+
+[![Stars](https://img.shields.io/github/stars/Ringmast4r/The-Art-of-War-CLI?style=flat-square&color=401F6F)](https://github.com/Ringmast4r/The-Art-of-War-CLI/stargazers)
+[![Forks](https://img.shields.io/github/forks/Ringmast4r/The-Art-of-War-CLI?style=flat-square&color=401F6F)](https://github.com/Ringmast4r/The-Art-of-War-CLI/network/members)
+[![Repo Size](https://img.shields.io/github/repo-size/Ringmast4r/The-Art-of-War-CLI?style=flat-square&color=401F6F)](https://github.com/Ringmast4r/The-Art-of-War-CLI)
+[![Last Commit](https://img.shields.io/github/last-commit/Ringmast4r/The-Art-of-War-CLI?style=flat-square&color=401F6F)](https://github.com/Ringmast4r/The-Art-of-War-CLI/commits/master)
+
+</div>
+
+---
+
 # 🗡️ The Art of War CLI
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-gold?style=for-the-badge)](https://opensource.org/licenses/MIT)
@@ -8,8 +30,6 @@
 [![Game](https://img.shields.io/badge/Interactive-Story%20Game-DC143C?style=for-the-badge)](https://github.com/Ringmast4r/The-Art-of-War-CLI)
 [![ASCII Art](https://img.shields.io/badge/ASCII-Warrior%20Art-gold?style=for-the-badge)](https://github.com/Ringmast4r/The-Art-of-War-CLI)
 
-[![GitHub stars](https://img.shields.io/github/stars/Ringmast4r/The-Art-of-War-CLI?style=social)](https://github.com/Ringmast4r/The-Art-of-War-CLI/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/Ringmast4r/The-Art-of-War-CLI?style=social)](https://github.com/Ringmast4r/The-Art-of-War-CLI/network/members)
 
 ---
 
@@ -19,7 +39,8 @@
 
 An immersive, interactive terminal application for reading Sun Tzu's "The Art of War" with cinematic animations, a TUI chapter reader, ASCII warrior art, and an epic story-driven game where YOU become Sun Tzu.
 
-## ✨ Features
+<a id="-features"></a>
+## `> features`
 
 ### 🎮 **The General's Path** - TUI Story Game
 Walk in Sun Tzu's footsteps! Experience an epic branching narrative in a beautiful gold-themed TUI:
@@ -70,7 +91,8 @@ Walk in Sun Tzu's footsteps! Experience an epic branching narrative in a beautif
 - **Better navigation** - All menus support ESC for back/exit
 - **Clean UX** - Removed all loading messages for instant startup
 
-## 🎨 Features
+<a id="-features-1"></a>
+## `> features`
 
 ### Core Reading Experience
 - 📖 **13 Complete Chapters** - Full authentic text with expanded content
@@ -101,7 +123,8 @@ Walk in Sun Tzu's footsteps! Experience an epic branching narrative in a beautif
 - ℹ️ **Comprehensive About** - Sun Tzu, The Art of War, Cao Cao's legacy, modern influence
 - 🎭 **Replay Intro** - Choose from multiple intro sequences
 
-## 📦 Installation
+<a id="-installation"></a>
+## `> installation`
 
 ### 🪟 Windows (PowerShell/CMD)
 ```powershell
@@ -146,7 +169,8 @@ node index.js --sequence test-paint      # Paint splash
 node index.js --sequence test-brush      # Brushstroke sweep
 ```
 
-## 🎮 Full Intro Sequence
+<a id="-full-intro-sequence"></a>
+## `> full_intro_sequence`
 
 The complete intro plays 12 cinematic animations:
 
@@ -165,7 +189,8 @@ The complete intro plays 12 cinematic animations:
 
 **Press SPACEBAR at any time to skip to main menu!**
 
-## 🎯 Interactive Menu
+<a id="-interactive-menu"></a>
+## `> interactive_menu`
 
 ### Main Menu Options
 
@@ -200,7 +225,8 @@ While reading chapters:
 - **Arrow Keys** - Navigate menus
 - **ENTER** - Select / Continue
 
-## 📚 Complete Chapter List
+<a id="-complete-chapter-list"></a>
+## `> complete_chapter_list`
 
 1. **Laying Plans** - The five fundamental factors
 2. **Waging War** - Understanding the economy of warfare
@@ -216,7 +242,8 @@ While reading chapters:
 12. **The Attack by Fire** - Using weapons effectively
 13. **The Use of Spies** - Importance of information
 
-## 🎨 Design Philosophy
+<a id="-design-philosophy"></a>
+## `> design_philosophy`
 
 ### Color Theme
 - **Crimson Red (#DC143C)** - Primary color representing:
@@ -233,7 +260,8 @@ While reading chapters:
 - **Blood effects** - Realistic dripping and spray patterns
 - **Warrior art** - Detailed ASCII illustrations inspired by ancient drawings
 
-## 🛠️ Technical Stack
+<a id="-technical-stack"></a>
+## `> technical_stack`
 
 Built with:
 - **Node.js** - Runtime environment (v14+)
@@ -268,7 +296,8 @@ art-of-war-cli/
     └── generals-path.js      # Interactive story game (The General's Path)
 ```
 
-## 📋 Requirements
+<a id="-requirements"></a>
+## `> requirements`
 
 - **Node.js** v14 or higher
 - **Terminal** with UTF-8 support
@@ -276,7 +305,8 @@ art-of-war-cli/
 - **Terminal** with 256 color support (for best experience)
 - **Minimum** 80x24 terminal size (larger recommended for TUI reader)
 
-## 🎮 The General's Path - Game Guide
+<a id="-the-generals-path---game-guide"></a>
+## `> the_generals_path___game_guide`
 
 ### Overview
 Experience Sun Tzu's life through an interactive narrative with:
@@ -298,7 +328,8 @@ Experience Sun Tzu's life through an interactive narrative with:
 - Discipline and wisdom are often rewarded
 - Sometimes winning without fighting is best
 
-## 🤝 Contributing
+<a id="-contributing"></a>
+## `> contributing`
 
 Contributions are welcome! Feel free to:
 - 🐛 Report bugs
@@ -308,18 +339,21 @@ Contributions are welcome! Feel free to:
 - 🎮 Add new game chapters or endings
 - 🔀 Submit pull requests
 
-## 📜 License
+<a id="-license"></a>
+## `> license`
 
 MIT License - Free to use for learning and personal projects.
 
-## 🙏 Acknowledgments
+<a id="-acknowledgments"></a>
+## `> acknowledgments`
 
 - **Original Text**: Sun Tzu's "The Art of War" (Public Domain, 5th century BC)
 - **ASCII Art**: Inspired by traditional East Asian calligraphy and warrior drawings
 - **Cao Cao**: Legendary Three Kingdoms warlord whose commentary preserved the text
 - **Historical Sources**: Various translations and interpretations
 
-## 🔮 Roadmap
+<a id="-roadmap"></a>
+## `> roadmap`
 
 ### Completed ✅
 - [x] Export quotes to file
@@ -345,7 +379,8 @@ MIT License - Free to use for learning and personal projects.
 - [ ] Achievement system
 - [ ] Custom color themes
 
-## 📸 Screenshots
+<a id="-screenshots"></a>
+## `> screenshots`
 
 ### TUI Chapter Reader
 ```
@@ -379,7 +414,8 @@ MIT License - Free to use for learning and personal projects.
 
 ---
 
-## 💭 Featured Quotes
+<a id="-featured-quotes"></a>
+## `> featured_quotes`
 
 > **"All warfare is based on deception."**
 
@@ -396,3 +432,11 @@ MIT License - Free to use for learning and personal projects.
 *Built with ❤️ by Ringmast4r*
 
 🗡️ **Master strategy. Command respect. Achieve victory.** 🗡️
+
+---
+
+<div align="center">
+
+<img width="100%" alt="THE ART OF WAR CLI footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:401F6F,100:000000&height=120&section=footer&text=RINGMAST4R%20%2F%2F%20READER&fontSize=18&fontColor=ffffff&fontAlignY=65"/>
+
+</div>
